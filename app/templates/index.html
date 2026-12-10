@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>What symptoms do you have?</h2>
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+<form method="post" action="{{ url_for('main.predict') }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label for="symptoms">Enter symptoms separated by commas</label>
+  <input type="text" id="symptoms" name="symptoms" value="{{ raw }}"
+         placeholder="e.g. fever, cough, headache" maxlength="500" required>
+  <p><button type="submit">Check</button></p>
+</form>
+{% if known %}
+<details><summary class="muted">Symptoms the model knows</summary>
+  <p class="muted">{{ known | join(", ") }}</p>
+</details>
+{% endif %}
+{% endblock %}

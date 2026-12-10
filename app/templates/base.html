@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HealthTrack AI - Symptom Checker</title>
+  <style>
+    body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#1f2933}
+    nav a{margin-right:1rem}
+    input[type=text],textarea{width:100%;padding:.6rem;font-size:1rem;box-sizing:border-box}
+    button{padding:.6rem 1.2rem;font-size:1rem;cursor:pointer}
+    .error{background:#fde8e8;border:1px solid #f5b5b5;padding:.7rem;border-radius:6px}
+    .notice{background:#e6f4ea;border:1px solid #a8d5b5;padding:.7rem;border-radius:6px}
+    .warn{background:#fff8e1;border:1px solid #f0d98c;padding:.7rem;border-radius:6px}
+    .bar{background:#e4e7eb;border-radius:4px;height:14px}
+    .bar span{display:block;background:#2b7de9;height:14px;border-radius:4px}
+    .muted{color:#616e7c;font-size:.9rem}
+    .card{border:1px solid #d9e2ec;border-radius:8px;padding:1rem;margin:1rem 0}
+  </style>
+</head>
+<body>
+  <h1>HealthTrack AI</h1>
+  <nav><a href="{{ url_for('main.index') }}">Check symptoms</a>
+       <a href="{{ url_for('main.saved') }}">Saved results</a></nav>
+  <hr>
+  {% block content %}{% endblock %}
+  <p class="warn muted">This tool uses a small model trained on synthetic data.
+     It is not medical advice. Please consult a healthcare professional.</p>
+</body>
+</html>

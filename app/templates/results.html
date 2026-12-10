@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Results</h2>
+<p>Symptoms: <strong>{{ symptoms | join(", ") }}</strong></p>
+{% if result %}
+  {% if result.unrecognized %}
+  <p class="warn">Not recognised and ignored: {{ result.unrecognized | join(", ") }}</p>
+  {% endif %}
+  {% for p in result.predictions %}
+  <div class="card">
+    <strong>{{ p.condition }}</strong> - {{ p.confidence }}%
+    <div class="bar"><span style="width: {{ p.confidence }}%"></span></div>
+  </div>
+  {% endfor %}
+  <form method="post" action="{{ url_for('main.save') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <input type="hidden" name="symptoms" value="{{ result.recognized | join(', ') }}">
+    <button type="submit">Save these results</button>
+  </form>
+{% else %}
+  <p class="warn" role="alert">{{ message }}</p>
+{% endif %}
+<p><a href="{{ url_for('main.index') }}">Try again</a></p>
+{% endblock %}

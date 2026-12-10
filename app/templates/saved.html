@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Saved results</h2>
+{% if just_saved %}<p class="notice">Results saved.</p>{% endif %}
+{% for r in results %}
+<div class="card">
+  <div class="muted">{{ r.created_at }}</div>
+  <p>Symptoms: <strong>{{ r.symptoms | join(", ") }}</strong></p>
+  <ul>{% for p in r.predictions %}<li>{{ p.condition }} - {{ p.confidence }}%</li>{% endfor %}</ul>
+</div>
+{% else %}
+<p>Nothing saved yet.</p>
+{% endfor %}
+{% endblock %}
