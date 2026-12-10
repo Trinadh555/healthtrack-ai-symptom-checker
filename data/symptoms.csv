@@ -1,0 +1,1801 @@
+symptoms,condition
+"chest tightness,shortness of breath,wheezing",Asthma
+"burning urination,chills,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"dizziness,fatigue,loss of appetite,pale skin",Anemia
+"cough,runny nose,sneezing,sore throat,stomach pain",Common Cold
+"cough,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"diarrhea,fever,loss of appetite,sore throat,stomach pain,vomiting",Gastroenteritis
+"chills,diarrhea,fatigue,nausea,stomach pain",Food Poisoning
+"burning urination,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"body ache,chills,fatigue,fever",Influenza
+"headache,nausea,sensitivity to light",Migraine
+"high fever,joint pain,loss of smell,nausea,rash,severe headache",Dengue
+"congestion,cough,headache,sneezing,sore throat",Common Cold
+"burning urination,fever,lower abdominal pain,stomach pain",Urinary Tract Infection
+"high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"burning urination,pain behind eyes,rash,severe headache",Dengue
+"body ache,fatigue,fever,headache,shortness of breath",COVID-19
+"cough,joint pain,pain behind eyes,rash,severe headache",Dengue
+"diarrhea,fatigue,nausea,vomiting",Gastroenteritis
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"congestion,cough,runny nose,sore throat",Common Cold
+"diarrhea,fatigue,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"body ache,cough,headache,high fever,shortness of breath",COVID-19
+"itchy eyes,watery eyes",Allergic Rhinitis
+"chest tightness,cough,wheezing",Asthma
+"congestion,cough,runny nose,sneezing",Common Cold
+"congestion,cough,fatigue,runny nose,sneezing,sore throat",Common Cold
+"dizziness,high fever,joint pain,rash,severe headache,vomiting",Dengue
+"diarrhea,fatigue,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"chills,diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"dizziness,shortness of breath",Anemia
+"fever,headache,sore throat,swollen glands",Strep Throat
+"headache,nausea,sensitivity to light",Migraine
+"dizziness,fatigue,headache,shortness of breath",Anemia
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"congestion,cough,runny nose,shortness of breath,sneezing,sore throat",Common Cold
+"burning urination,chills,fever,frequent urination,lower abdominal pain,pain behind eyes",Urinary Tract Infection
+"dizziness,fatigue,pale skin,watery eyes",Anemia
+"congestion,cough,runny nose,sore throat",Common Cold
+"headache,sore throat,swollen glands",Strep Throat
+"chills,fatigue,fever",Influenza
+"body ache,chills,cough,fatigue,fever,headache",Influenza
+"cold hands,fatigue,pale skin",Anemia
+"congestion,cough,runny nose,sore throat",Common Cold
+"fever,headache,rash,sore throat",Strep Throat
+"diarrhea,fever,joint pain,stomach pain,vomiting",Gastroenteritis
+"dizziness,fatigue,pale skin,swollen glands",Anemia
+"chills,cough,fever,headache",Influenza
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"dizziness,headache,sensitivity to light",Migraine
+"chest tightness,shortness of breath,vomiting,wheezing",Asthma
+"body ache,chills,cough,fatigue,fever,loss of appetite",Influenza
+"congestion,fatigue,runny nose,sneezing",Common Cold
+"cough,itchy eyes,sneezing,watery eyes",Allergic Rhinitis
+"blurred vision,dizziness,fatigue,headache,pale skin",Anemia
+"diarrhea,fever,stomach pain",Gastroenteritis
+"body ache,chills,cough,fatigue,fever,headache,loss of appetite",Influenza
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"cough,fatigue,fever,headache,loss of smell",COVID-19
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"dizziness,pale skin",Anemia
+"chest tightness,shortness of breath,wheezing",Asthma
+"body ache,chills,cough,fatigue,fever,headache,nausea,sore throat",Influenza
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"headache,sore throat,swollen glands",Strep Throat
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"fatigue,fever,headache,sore throat,swollen glands",Strep Throat
+"high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"headache,sore throat",Strep Throat
+"cough,fatigue,fever,shortness of breath,sore throat",COVID-19
+"chest tightness,congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"chills,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"chills,fever,lower abdominal pain",Urinary Tract Infection
+"cold hands,pale skin",Anemia
+"fatigue,fever,loss of smell,shortness of breath",COVID-19
+"diarrhea,fatigue,fever,stomach pain",Gastroenteritis
+"congestion,headache,runny nose,sneezing,sore throat",Common Cold
+"cold hands,dizziness,pale skin",Anemia
+"burning urination,chills,fever,frequent urination",Urinary Tract Infection
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"burning urination,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"sore throat,swollen glands",Strep Throat
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache,shortness of breath",Dengue
+"burning urination,chills,cloudy urine,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"dizziness,pale skin",Anemia
+"high fever,joint pain,nausea,pain behind eyes,rash,vomiting",Dengue
+"fever,nausea,rash,swollen glands",Strep Throat
+"congestion,cough,pain behind eyes,runny nose,sneezing",Common Cold
+"fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"body ache,cough,fatigue,fever,headache,nausea,shortness of breath",COVID-19
+"fatigue,high fever,joint pain,nausea,pain behind eyes,vomiting,wheezing",Dengue
+"body ache,chills,cough,fatigue,fever,loss of appetite",Influenza
+"cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache,vomiting",Dengue
+"chills,diarrhea,fever,stomach pain,vomiting",Food Poisoning
+"congestion,cough,runny nose,sneezing",Common Cold
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"fever,sore throat,swollen glands",Strep Throat
+"fatigue,pale skin",Anemia
+"fever,sore throat,swollen glands",Strep Throat
+"congestion,cough,runny nose,sneezing",Common Cold
+"burning urination,lower abdominal pain",Urinary Tract Infection
+itchy eyes,Allergic Rhinitis
+"chest tightness,shortness of breath,wheezing",Asthma
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Gastroenteritis
+"cold hands,dizziness,fatigue",Anemia
+"high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"diarrhea,fatigue,fever,nausea,stomach pain",Gastroenteritis
+"diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"blurred vision,dizziness,nausea,sensitivity to light,vomiting",Migraine
+"cold hands,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chest tightness,diarrhea,shortness of breath,wheezing",Asthma
+"headache,nausea,sensitivity to light",Migraine
+"body ache,congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"diarrhea,fever,nausea,sensitivity to light,vomiting",Gastroenteritis
+"cough,fatigue,fever,rash",Influenza
+"cough,itchy eyes,loss of appetite,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"shortness of breath,sneezing,wheezing",Asthma
+"fatigue,pale skin,shortness of breath",Anemia
+"chills,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"cough,fatigue,fever,shortness of breath",COVID-19
+"cough,fatigue,fever,headache,loss of smell,shortness of breath,sore throat",COVID-19
+"cloudy urine,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"diarrhea,stomach pain,vomiting",Food Poisoning
+"fever,nausea,shortness of breath,stomach pain,vomiting",Gastroenteritis
+"fatigue,wheezing",Asthma
+"headache,nausea,sensitivity to light,vomiting",Migraine
+"cold hands,diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"congestion,fatigue,pain behind eyes,runny nose,sneezing,sore throat",Common Cold
+"fatigue,fever,loss of smell,lower abdominal pain,shortness of breath",COVID-19
+"fever,nausea",Strep Throat
+"fever,stomach pain,vomiting",Gastroenteritis
+"dizziness,pale skin",Anemia
+"headache,pale skin",Anemia
+"body ache,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"dizziness,headache,pale skin,shortness of breath",Anemia
+"body ache,chills,cough,fatigue,fever",Influenza
+"chills,fatigue,fever,nausea,pale skin,vomiting",Food Poisoning
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"nausea,stomach pain,vomiting",Food Poisoning
+"congestion,cough,headache,runny nose,sore throat",Common Cold
+"cough,fatigue,wheezing",Asthma
+"diarrhea,fatigue,stomach pain,vomiting",Gastroenteritis
+"fatigue,joint pain",Anemia
+"chills,diarrhea,nausea",Food Poisoning
+"fever,sore throat,swollen glands,watery eyes",Strep Throat
+"fatigue,fever,sneezing,stomach pain,vomiting",Gastroenteritis
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"fever,headache,nausea,sore throat",Strep Throat
+"fatigue,vomiting",Food Poisoning
+"diarrhea,headache,nausea,stomach pain",Food Poisoning
+"high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"body ache,chills,cough,fatigue,fever",Influenza
+"body ache,chills,cough,fatigue,fever",Influenza
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"cough,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"dizziness,headache,nausea",Migraine
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,cough,headache,runny nose,sore throat",Common Cold
+"body ache,cough,fatigue,fever",Influenza
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"congestion,fatigue,headache,runny nose,sneezing",Common Cold
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"dizziness,fatigue,headache,pale skin,shortness of breath",Anemia
+"rash,sore throat,swollen glands",Strep Throat
+"diarrhea,fatigue,nausea,stomach pain",Food Poisoning
+"fever,lower abdominal pain,rash,sore throat,swollen glands",Strep Throat
+"nausea,stomach pain,vomiting",Food Poisoning
+"runny nose,sore throat",Common Cold
+"chills,cough,fatigue,fever",Influenza
+"congestion,headache",Common Cold
+"burning urination,fever,frequent urination,lower abdominal pain,severe headache",Urinary Tract Infection
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"congestion,cough,sneezing",Common Cold
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"fatigue,fever,loss of smell,shortness of breath",COVID-19
+"blurred vision,headache,nausea,sensitivity to light,vomiting",Migraine
+"chest tightness,shortness of breath,wheezing",Asthma
+"blurred vision,burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"diarrhea,fever,stomach pain",Gastroenteritis
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"fever,sore throat,swollen glands",Strep Throat
+"body ache,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"chest tightness,shortness of breath,wheezing",Asthma
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache,sneezing",Dengue
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,itchy eyes,sneezing",Allergic Rhinitis
+"itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"chest tightness,shortness of breath,wheezing",Asthma
+"shortness of breath,wheezing",Asthma
+"congestion,fatigue,runny nose,sneezing,sore throat",Common Cold
+"congestion,cough,sneezing,sore throat",Common Cold
+"cold hands,dizziness,fatigue,pale skin,rash",Anemia
+"diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"cold hands,high fever",Anemia
+"chills,cold hands,dizziness,fatigue",Anemia
+"body ache,cough,fatigue,fever",Influenza
+"diarrhea,fever,rash",Food Poisoning
+"cloudy urine,diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"congestion,cough,headache,runny nose,sneezing,sore throat",Common Cold
+"fever,stomach pain",Gastroenteritis
+"high fever,joint pain,pain behind eyes,rash",Dengue
+"body ache,chills,cough,fatigue,fever,headache,loss of appetite",Influenza
+"fever,loss of smell,shortness of breath",COVID-19
+"fatigue,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"diarrhea,nausea,stomach pain,vomiting",Gastroenteritis
+"joint pain,pain behind eyes,rash,severe headache",Dengue
+"chills,cough,fatigue,fever,headache",Influenza
+"shortness of breath,wheezing",Asthma
+"chills,cough,fatigue,fever,headache",Influenza
+"body ache,chills,fatigue,fever,high fever",Influenza
+"blurred vision,dizziness,headache,nausea,runny nose,sensitivity to light",Migraine
+"body ache,cough,fever,loss of smell,nausea,shortness of breath",COVID-19
+"chest tightness,cough,wheezing",Asthma
+"dizziness,headache,nausea,sensitivity to light",Migraine
+"fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"cold hands,diarrhea,fatigue,pale skin",Anemia
+"fever,loss of appetite,nausea,vomiting",Gastroenteritis
+"chest tightness,cough,fever,shortness of breath",Asthma
+"itchy eyes,sneezing",Allergic Rhinitis
+"fatigue,fever,nausea,stomach pain,watery eyes",Food Poisoning
+"cold hands,fatigue,shortness of breath,wheezing",Asthma
+"congestion,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"chest tightness,fatigue,shortness of breath",Asthma
+"congestion,fatigue,headache,runny nose,sneezing,sore throat",Common Cold
+"fatigue,headache,pale skin",Anemia
+"rash,swollen glands",Strep Throat
+"cough,fatigue,fever,headache,shortness of breath,sore throat",COVID-19
+"high fever,joint pain,pain behind eyes,rash",Dengue
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"burning urination,cloudy urine,frequent urination,loss of appetite,lower abdominal pain",Urinary Tract Infection
+"fever,sore throat,swollen glands,vomiting",Strep Throat
+"chills,diarrhea,fatigue,fever,nausea,sneezing,stomach pain,vomiting",Food Poisoning
+"high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"itchy eyes,pain behind eyes,runny nose,sneezing",Allergic Rhinitis
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chills,fever,frequent urination,lower abdominal pain,severe headache",Urinary Tract Infection
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,fever,stomach pain,vomiting,wheezing",Gastroenteritis
+"dizziness,fatigue,pale skin",Anemia
+"sore throat,swollen glands",Strep Throat
+"body ache,chills,cough,fatigue,fever,headache,loss of appetite,sore throat",Influenza
+sensitivity to light,Migraine
+"congestion,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"burning urination,chills,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,headache,loss of smell",COVID-19
+"body ache,chills,fatigue,fever,headache,sensitivity to light",Influenza
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"cough,loss of smell,shortness of breath",COVID-19
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,rash,sore throat",Strep Throat
+"body ache,cough,fever,headache",Influenza
+"burning urination,cloudy urine,frequent urination",Urinary Tract Infection
+"headache,loss of smell,nausea,sensitivity to light",Migraine
+"nausea,sensitivity to light",Migraine
+"fever,rash",Strep Throat
+"fatigue,high fever,pain behind eyes,rash,severe headache",Dengue
+"nausea,stomach pain,vomiting",Food Poisoning
+"fever,sore throat",Strep Throat
+"cold hands,dizziness,fatigue,pale skin,runny nose,shortness of breath",Anemia
+"itchy eyes,runny nose",Allergic Rhinitis
+"fatigue,headache,runny nose,sneezing,sore throat",Common Cold
+"cold hands,dizziness,fatigue,pale skin,shortness of breath",Anemia
+"congestion,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"burning urination,diarrhea,fatigue,fever,stomach pain",Gastroenteritis
+"congestion,cough,fatigue,nausea,sneezing",Common Cold
+"headache,runny nose,sneezing,sore throat",Common Cold
+"burning urination,chills,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chest tightness,shortness of breath,wheezing",Asthma
+"headache,nausea,vomiting",Migraine
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"chest tightness,shortness of breath,vomiting,wheezing",Asthma
+"fever,headache,rash,swollen glands",Strep Throat
+"congestion,itchy eyes",Allergic Rhinitis
+"body ache,chills,cough,fatigue,fever,itchy eyes",Influenza
+"diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"chills,diarrhea,fever,nausea,vomiting",Food Poisoning
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"cough,fatigue,fever,shortness of breath",COVID-19
+"body ache,cough,fever,loss of smell,shortness of breath",COVID-19
+"fatigue,nausea,pale skin",Anemia
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"chills,diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"chills,diarrhea,fever,joint pain,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"chills,diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"body ache,headache,nausea,sensitivity to light",Migraine
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"burning urination,chills,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"body ache,congestion,fatigue,runny nose,sneezing,sore throat",Common Cold
+"blurred vision,cough,headache,nausea,sensitivity to light",Migraine
+"dizziness,headache",Migraine
+"fatigue,pale skin,shortness of breath",Anemia
+"diarrhea,fever,loss of appetite,stomach pain",Gastroenteritis
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"diarrhea,nausea,sore throat,swollen glands",Strep Throat
+"blurred vision,headache,nausea,sore throat",Migraine
+"fever,nausea,rash,sore throat",Strep Throat
+shortness of breath,Asthma
+"dizziness,fatigue,loss of smell",Anemia
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,cough,fatigue,runny nose,sore throat",Common Cold
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"dizziness,fatigue",Anemia
+"fatigue,fever,headache,loss of appetite,loss of smell,shortness of breath",COVID-19
+"body ache,chills,cough,fatigue,fever,sore throat",Influenza
+"body ache,chills,cough,fatigue,fever,sore throat",Influenza
+"chills,diarrhea,fatigue,nausea,vomiting",Food Poisoning
+"high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fatigue,fever,headache,stomach pain,vomiting",Gastroenteritis
+"body ache,chills,cough,fatigue,fever",Influenza
+"body ache,chills,cough,fatigue,headache",Influenza
+"headache,nausea,pain behind eyes,sensitivity to light,vomiting",Migraine
+"congestion,cough,headache,runny nose,sneezing,sore throat",Common Cold
+"burning urination,cloudy urine,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,rash,sore throat,swollen glands",Strep Throat
+"cough,high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"body ache,chills,cough,fatigue,sore throat",Influenza
+"diarrhea,dizziness,fatigue,fever,nausea",Food Poisoning
+"high fever,joint pain,pain behind eyes,severe headache,vomiting",Dengue
+"congestion,diarrhea,itchy eyes,sneezing",Allergic Rhinitis
+"fatigue,headache,pale skin",Anemia
+"cold hands,dizziness,fatigue,pale skin",Anemia
+"cloudy urine,itchy eyes",Allergic Rhinitis
+"nausea,sensitivity to light",Migraine
+"dizziness,fatigue,pale skin",Anemia
+"fever,nausea,rash,sore throat",Strep Throat
+"cough,fever,loss of smell,shortness of breath,sore throat,vomiting",COVID-19
+"itchy eyes,loss of smell,runny nose,sneezing",Allergic Rhinitis
+"congestion,cough,headache,runny nose,sneezing",Common Cold
+"congestion,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"cough,sneezing,sore throat",Common Cold
+"cough,itchy eyes,sneezing,watery eyes",Allergic Rhinitis
+"cough,runny nose,sneezing",Allergic Rhinitis
+"dizziness,headache,nausea,sensitivity to light",Migraine
+"fever,sore throat,swollen glands",Strep Throat
+"pale skin,shortness of breath",Anemia
+"congestion,sneezing",Allergic Rhinitis
+"nausea,rash,sore throat,swollen glands",Strep Throat
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"congestion,itchy eyes,sneezing",Allergic Rhinitis
+"high fever,joint pain,nausea,pain behind eyes,rash",Dengue
+"congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"congestion,runny nose,sneezing",Allergic Rhinitis
+"body ache,cough,fatigue,fever",Influenza
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"cough,runny nose,sneezing,vomiting,watery eyes",Allergic Rhinitis
+"cough,dizziness,loss of appetite",Influenza
+chest tightness,Asthma
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"headache,nausea,vomiting",Migraine
+"cold hands,nausea,sensitivity to light",Migraine
+"burning urination,fever,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fever,loss of appetite,nausea,stomach pain,vomiting",Gastroenteritis
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"cough,itchy eyes,runny nose",Allergic Rhinitis
+"burning urination,chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"fever,nausea,sore throat,swollen glands",Strep Throat
+"fatigue,fever,headache",Influenza
+"chills,diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"congestion,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"cold hands,dizziness,pale skin",Anemia
+"runny nose,sneezing",Allergic Rhinitis
+"chills,cough,fatigue,fever",Influenza
+"diarrhea,fatigue,loss of appetite,stomach pain",Gastroenteritis
+"dizziness,headache,nausea,pale skin,sensitivity to light",Migraine
+"blurred vision,headache,nausea,sensitivity to light,sore throat",Migraine
+"diarrhea,fever,nausea,stomach pain",Gastroenteritis
+"burning urination,nausea,sensitivity to light,vomiting",Migraine
+"runny nose,sneezing,watery eyes",Allergic Rhinitis
+"fever,rash,swollen glands",Strep Throat
+"headache,sensitivity to light,vomiting",Migraine
+"cough,fatigue,loss of smell,shortness of breath",COVID-19
+"congestion,nausea,sore throat,swollen glands",Strep Throat
+"burning urination,dizziness,fatigue,shortness of breath",Anemia
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chills,diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"burning urination,cloudy urine,frequent urination",Urinary Tract Infection
+"high fever,joint pain,pain behind eyes,severe headache",Dengue
+"cough,fatigue,loss of smell,shortness of breath,sore throat",COVID-19
+"diarrhea,fever,loss of appetite,nausea,stomach pain,vomiting",Gastroenteritis
+"dizziness,headache,nausea",Migraine
+"chills,diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"dizziness,nausea,sensitivity to light",Migraine
+"dizziness,headache,nausea,sensitivity to light",Migraine
+"cold hands,headache,nausea,sensitivity to light",Migraine
+"cough,diarrhea,stomach pain,vomiting",Gastroenteritis
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"congestion,diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"congestion,headache,sneezing,sore throat",Common Cold
+"body ache,chills,cough,fatigue,fever,headache,loss of appetite,sore throat",Influenza
+"rash,swollen glands",Strep Throat
+"congestion,itchy eyes,sneezing",Allergic Rhinitis
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"high fever,joint pain,pain behind eyes,severe headache",Dengue
+"headache,nausea",Migraine
+"chills,fatigue,fever",Influenza
+"runny nose,sneezing",Allergic Rhinitis
+"congestion,cough,fatigue,runny nose,sneezing,vomiting",Common Cold
+"itchy eyes,runny nose",Allergic Rhinitis
+"high fever,joint pain,pain behind eyes,rash",Dengue
+"body ache,cough,fatigue,headache,loss of smell,shortness of breath,sore throat",COVID-19
+"fever,stomach pain,vomiting",Gastroenteritis
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"cough,headache,runny nose,sneezing,sore throat",Common Cold
+"nausea,sensitivity to light",Migraine
+"headache,nausea,sensitivity to light",Migraine
+"diarrhea,fatigue,stomach pain,vomiting",Gastroenteritis
+"congestion,itchy eyes,pain behind eyes,runny nose,sneezing",Allergic Rhinitis
+"body ache,chills,cough,fatigue,fever,sore throat",Influenza
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"fatigue,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"burning urination,chills,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"dizziness,fatigue,headache,pale skin,shortness of breath,watery eyes",Anemia
+"fever,headache,runny nose,swollen glands",Strep Throat
+"sore throat,swollen glands",Strep Throat
+"fever,nausea,vomiting",Food Poisoning
+"congestion,runny nose,sneezing",Common Cold
+"dizziness,shortness of breath",Anemia
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"fever,sore throat,swollen glands",Strep Throat
+"fever,sore throat,swollen glands",Strep Throat
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"rash,severe headache",Dengue
+"congestion,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"body ache,cough,fatigue,loss of smell,swollen glands",COVID-19
+"fever,sore throat,stomach pain,swollen glands",Strep Throat
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"diarrhea,fatigue,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"frequent urination,lower abdominal pain",Urinary Tract Infection
+"fatigue,headache,loss of smell,shortness of breath",COVID-19
+"fatigue,high fever,pale skin",Anemia
+"headache,nausea,sensitivity to light",Migraine
+"fever,vomiting",Gastroenteritis
+"fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"burning urination,chills,frequent urination,lower abdominal pain,vomiting",Urinary Tract Infection
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"chills,diarrhea,fatigue,fever,nausea,vomiting",Food Poisoning
+"fatigue,high fever,joint pain,nausea,pain behind eyes,rash,severe headache,shortness of breath,vomiting",Dengue
+"joint pain,pain behind eyes,rash,severe headache",Dengue
+"congestion,cough,sneezing,sore throat",Common Cold
+"diarrhea,fatigue,loss of appetite,nausea,stomach pain",Gastroenteritis
+"congestion,fatigue,headache,sneezing",Common Cold
+"cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"burning urination,chills,cloudy urine,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"pain behind eyes,severe headache",Dengue
+"congestion,cough,headache,high fever,runny nose,sneezing,sore throat",Common Cold
+"itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"chills,cough,fever,high fever",Influenza
+"congestion,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"chest tightness,shortness of breath,wheezing",Asthma
+"congestion,cough,headache,runny nose,sore throat",Common Cold
+"body ache,chills,diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"fatigue,fever,loss of smell,shortness of breath",COVID-19
+"congestion,cough,frequent urination,runny nose,sneezing,sore throat",Common Cold
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"high fever,joint pain,rash",Dengue
+"body ache,cough,fever,headache",Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"diarrhea,fatigue,fever,nausea,stomach pain,vomiting",Food Poisoning
+"cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"body ache,congestion,cough,fatigue,loss of smell,shortness of breath",COVID-19
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"cough,fatigue,fever,shortness of breath,sore throat",COVID-19
+"fever,nausea,rash,swollen glands",Strep Throat
+"body ache,chills,cough,fatigue,fever,loss of appetite",Influenza
+"body ache,chills,cough,fatigue,fever,sore throat",Influenza
+"chest tightness,wheezing",Asthma
+"burning urination,rash",Strep Throat
+"dizziness,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"cough,fatigue,shortness of breath,wheezing",Asthma
+"dizziness,fatigue,pale skin,sneezing",Anemia
+"chills,fatigue,nausea",Food Poisoning
+"fever,sore throat",Strep Throat
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"cough,itchy eyes,sensitivity to light,sneezing",Allergic Rhinitis
+"cold hands,pale skin",Anemia
+"blurred vision,headache,nausea,sensitivity to light,vomiting",Migraine
+"cough,shortness of breath,wheezing",Asthma
+"cough,runny nose,sneezing,sore throat",Common Cold
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"burning urination,frequent urination,lower abdominal pain,watery eyes",Urinary Tract Infection
+"diarrhea,loss of appetite,runny nose,stomach pain,vomiting",Gastroenteritis
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"body ache,chills,cough,fatigue,fever,sore throat",Influenza
+"fatigue,pale skin",Anemia
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"fever,frequent urination,nausea,sore throat",Strep Throat
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fatigue,loss of appetite,stomach pain,vomiting,wheezing",Gastroenteritis
+"body ache,chills,cough,fatigue,fever,headache",Influenza
+"itchy eyes,runny nose,watery eyes",Allergic Rhinitis
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"nausea,stomach pain",Gastroenteritis
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fever,nausea,rash,stomach pain,vomiting",Food Poisoning
+"high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"high fever,joint pain,pain behind eyes,severe headache",Dengue
+"headache,nausea,sensitivity to light",Migraine
+"chest tightness,joint pain,shortness of breath,wheezing",Asthma
+"dizziness,fatigue,headache,pale skin,shortness of breath",Anemia
+"chills,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"fever,headache,nausea,rash,sore throat,swollen glands,vomiting",Strep Throat
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"body ache,chills,cough,fatigue,fever,loss of appetite,sore throat",Influenza
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"diarrhea,fever",Gastroenteritis
+"fever,nausea,rash,sore throat,swollen glands,wheezing",Strep Throat
+"sore throat,swollen glands",Strep Throat
+"high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"diarrhea,fatigue,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"fever,rash,sore throat,swollen glands",Strep Throat
+"burning urination,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"burning urination,cloudy urine,frequent urination",Urinary Tract Infection
+"chills,nausea,stomach pain,vomiting",Food Poisoning
+"fatigue,loss of smell,sore throat",COVID-19
+"fever,headache,rash",Strep Throat
+"body ache,chills,cough,fatigue,fever,loss of appetite,wheezing",Influenza
+"burning urination,chills,frequent urination,loss of appetite,lower abdominal pain",Urinary Tract Infection
+"fatigue,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"body ache,chills,cough,fatigue,fever",Influenza
+"cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"body ache,chills,fever,headache,loss of appetite",Influenza
+"fatigue,high fever,joint pain,nausea,pain behind eyes,severe headache",Dengue
+"dizziness,fatigue,pale skin",Anemia
+"congestion,cough,fatigue,runny nose,sneezing,sore throat",Common Cold
+"high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"fatigue,loss of smell,shortness of breath,sore throat",COVID-19
+"diarrhea,nausea,stomach pain,vomiting",Gastroenteritis
+"diarrhea,nausea,stomach pain,vomiting",Gastroenteritis
+"itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"headache,sensitivity to light",Migraine
+"body ache,chills,cough,fatigue,fever,headache,sore throat",Influenza
+"congestion,cough,runny nose,sneezing",Common Cold
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"fever,headache,sore throat,swollen glands",Strep Throat
+"cough,fatigue,headache,loss of smell",COVID-19
+"chills,diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"dizziness,fatigue,pale skin",Anemia
+"high fever,joint pain,pain behind eyes,severe headache,vomiting",Dengue
+"fatigue,itchy eyes,pale skin",Anemia
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"burning urination,cloudy urine,lower abdominal pain,pain behind eyes",Urinary Tract Infection
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"itchy eyes,runny nose",Allergic Rhinitis
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"high fever,joint pain,pain behind eyes,pale skin,rash,severe headache",Dengue
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"dizziness,fever,headache,nausea,sore throat,swollen glands",Strep Throat
+"cold hands,dizziness,pale skin,shortness of breath",Anemia
+"diarrhea,nausea,stomach pain,vomiting",Gastroenteritis
+"blurred vision,headache,nausea",Migraine
+"body ache,diarrhea,fatigue,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"congestion,cough,fatigue,sneezing,sore throat",Common Cold
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"diarrhea,fever,itchy eyes,stomach pain",Gastroenteritis
+"body ache,chills,cough,fatigue,fever,loss of appetite",Influenza
+"diarrhea,loss of appetite,nausea,vomiting",Gastroenteritis
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,itchy eyes,runny nose,swollen glands,watery eyes",Allergic Rhinitis
+"chest tightness,shortness of breath,wheezing",Asthma
+"diarrhea,fever,nausea,rash,sore throat,swollen glands",Strep Throat
+"diarrhea,nausea,vomiting",Food Poisoning
+"congestion,cough,fatigue,frequent urination,sneezing,sore throat",Common Cold
+"cough,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"diarrhea,fatigue,fever,nausea,vomiting",Food Poisoning
+"high fever,joint pain,pain behind eyes,severe headache",Dengue
+"headache,nausea,sensitivity to light",Migraine
+"headache,nausea,sensitivity to light,sore throat",Migraine
+"fever,rash,swollen glands",Strep Throat
+"body ache,chills,cough",Influenza
+"headache,nausea",Migraine
+"congestion,itchy eyes,runny nose,watery eyes",Allergic Rhinitis
+"runny nose,sneezing,sore throat",Common Cold
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"chills,cough,fatigue,fever",Influenza
+"fatigue,high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"body ache,chills,fatigue,fever,sore throat",Influenza
+"body ache,chills,cough,fatigue,swollen glands",Influenza
+"diarrhea,fever,stomach pain,wheezing",Gastroenteritis
+"congestion,itchy eyes,runny nose",Allergic Rhinitis
+"congestion,cough,itchy eyes,sneezing",Allergic Rhinitis
+"diarrhea,fatigue,fever,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,fever,vomiting",Food Poisoning
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"cough,fatigue,fever",Influenza
+"cough,headache,runny nose,sneezing,sore throat",Common Cold
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"body ache,cough,fatigue,fever,headache,loss of smell",COVID-19
+"cold hands,dizziness,fatigue,pale skin",Anemia
+"diarrhea,nausea,vomiting",Food Poisoning
+"fatigue,pale skin",Anemia
+"congestion,cough,runny nose,sneezing",Common Cold
+"itchy eyes,sore throat,swollen glands",Strep Throat
+"congestion,cough,high fever,runny nose,sneezing,sore throat",Common Cold
+"cough,itchy eyes,sneezing,wheezing",Allergic Rhinitis
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"fatigue,pale skin,rash",Anemia
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"body ache,cough,fatigue,fever,loss of smell",COVID-19
+"cough,runny nose,sore throat",Common Cold
+"cold hands,diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"congestion,cough,fatigue,headache,sneezing,sore throat",Common Cold
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,fever,frequent urination",Urinary Tract Infection
+"fatigue,stomach pain,vomiting",Gastroenteritis
+"fatigue,fever,nausea,sore throat",Strep Throat
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"fever,sore throat,swollen glands",Strep Throat
+"headache,vomiting",Food Poisoning
+"cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"fever,itchy eyes,rash,sore throat",Strep Throat
+"fever,rash,sore throat",Strep Throat
+"cough,fatigue,fever,shortness of breath",COVID-19
+"cough,fatigue,loss of smell,shortness of breath,sore throat",COVID-19
+"congestion,cough,headache,runny nose,sore throat",Common Cold
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"cough,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"blurred vision,dizziness,headache,sensitivity to light",Migraine
+"diarrhea,nausea,stomach pain",Food Poisoning
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"body ache,chills,cough,fatigue,loss of appetite",Influenza
+"fatigue,joint pain,pain behind eyes,rash,severe headache",Dengue
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"dizziness,fatigue,headache,pale skin",Anemia
+"diarrhea,high fever,nausea,stomach pain,vomiting",Food Poisoning
+"burning urination,cloudy urine,dizziness,frequent urination",Urinary Tract Infection
+"blurred vision,headache,nausea,sneezing",Migraine
+"itchy eyes,runny nose,stomach pain,watery eyes",Allergic Rhinitis
+"cough,dizziness,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+runny nose,Allergic Rhinitis
+blurred vision,Migraine
+"burning urination,frequent urination,loss of appetite,lower abdominal pain",Urinary Tract Infection
+"blurred vision,fever,swollen glands",Strep Throat
+"cough,itchy eyes,runny nose,shortness of breath,sneezing,watery eyes",Allergic Rhinitis
+"fever,headache,sore throat,swollen glands",Strep Throat
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"headache,sore throat",Strep Throat
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"cold hands,dizziness,fatigue,pale skin",Anemia
+"cough,runny nose,sneezing",Allergic Rhinitis
+"high fever,pain behind eyes,rash,severe headache",Dengue
+"chest tightness,lower abdominal pain,shortness of breath,wheezing",Asthma
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"body ache,chills,cough,fatigue,fever,frequent urination,headache,loss of appetite",Influenza
+"fever,sore throat,swollen glands",Strep Throat
+"blurred vision,cold hands,dizziness,fatigue,pale skin",Anemia
+"chills,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"high fever,joint pain,rash,severe headache",Dengue
+"fever,headache,nausea,sore throat,swollen glands",Strep Throat
+"high fever,joint pain,rash,severe headache",Dengue
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"chest tightness,shortness of breath,wheezing",Asthma
+"congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"chills,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"fatigue,headache,loss of smell,shortness of breath",COVID-19
+"chest tightness,cough,fatigue,wheezing",Asthma
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+stomach pain,Gastroenteritis
+"chest tightness,shortness of breath,wheezing",Asthma
+"fatigue,shortness of breath,wheezing",Asthma
+"itchy eyes,runny nose,watery eyes",Allergic Rhinitis
+"fatigue,high fever,joint pain,rash,severe headache,vomiting",Dengue
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+sore throat,Strep Throat
+"chest tightness,shortness of breath,wheezing",Asthma
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"cloudy urine,fatigue,headache,pale skin",Anemia
+"body ache,chills,cough,fatigue,fever",Influenza
+"chills,diarrhea,stomach pain",Food Poisoning
+"fatigue,headache,pale skin,shortness of breath",Anemia
+"diarrhea,stomach pain,vomiting",Gastroenteritis
+"dizziness,headache,pale skin,shortness of breath",Anemia
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"cough,headache,runny nose,sneezing,sore throat",Common Cold
+"nausea,sensitivity to light",Migraine
+"high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"nausea,sore throat,swollen glands",Strep Throat
+"high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"fatigue,high fever,joint pain,nausea,pain behind eyes,rash,severe headache,wheezing",Dengue
+"fever,sore throat",Strep Throat
+"loss of appetite,stomach pain,vomiting",Gastroenteritis
+"cold hands,dizziness,pale skin",Anemia
+"dizziness,fatigue,headache,pale skin,shortness of breath",Anemia
+"high fever,nausea,pain behind eyes,rash,severe headache,vomiting",Dengue
+"burning urination,chills,lower abdominal pain",Urinary Tract Infection
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"body ache,fever,nausea,sore throat,swollen glands",Strep Throat
+"dizziness,fatigue",Anemia
+"fever,headache,lower abdominal pain,nausea,sore throat",Strep Throat
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"headache,nausea",Migraine
+"dizziness,headache,pale skin,shortness of breath",Anemia
+"headache,nausea,sensitivity to light,wheezing",Migraine
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"diarrhea,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"high fever,joint pain,nausea,pain behind eyes,severe headache",Dengue
+"diarrhea,vomiting",Gastroenteritis
+"diarrhea,fatigue,fever,stomach pain",Gastroenteritis
+"cough,itchy eyes,watery eyes",Allergic Rhinitis
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chills,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"cough,fatigue,fever,shortness of breath",COVID-19
+"chills,diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"chest tightness,shortness of breath,wheezing",Asthma
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"fatigue,pale skin",Anemia
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"body ache,cold hands,dizziness,fatigue,headache,pale skin",Anemia
+"congestion,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"chest tightness,wheezing",Asthma
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"fever,headache,nausea,rash,sore throat,swollen glands",Strep Throat
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"fever,sore throat,swollen glands",Strep Throat
+"congestion,cough,fatigue,rash,runny nose,sneezing,sore throat",Common Cold
+"chills,cough,fatigue,fever,pale skin,sore throat",Influenza
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"high fever,nausea,pain behind eyes,rash,severe headache",Dengue
+"itchy eyes,sneezing",Allergic Rhinitis
+"congestion,cough,runny nose,sore throat",Common Cold
+"burning urination,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chills,cough,fatigue,fever,headache",Influenza
+"dizziness,fatigue,headache,pale skin",Anemia
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"congestion,cough,itchy eyes,rash,runny nose",Allergic Rhinitis
+"high fever,joint pain,rash,severe headache,vomiting",Dengue
+"dizziness,headache,nausea,sensitivity to light",Migraine
+"body ache,fatigue,fever,loss of appetite,sensitivity to light,sore throat",Influenza
+"congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"diarrhea,fatigue,high fever,joint pain,pain behind eyes,severe headache,vomiting",Dengue
+"body ache,chills,cough,fatigue,fever,loss of appetite,watery eyes",Influenza
+"cough,fatigue,fever,headache,loss of smell,shortness of breath,sore throat",COVID-19
+"diarrhea,fatigue,itchy eyes,nausea,stomach pain,vomiting",Food Poisoning
+"headache,nausea,sensitivity to light,vomiting,watery eyes",Migraine
+"chills,cough,fatigue",Influenza
+"high fever,nausea,pain behind eyes,severe headache",Dengue
+"chills,cough,fatigue,fever,headache,sore throat",Influenza
+"dizziness,fatigue,pale skin",Anemia
+"burning urination,cloudy urine,fatigue,frequent urination,lower abdominal pain",Urinary Tract Infection
+"runny nose,sneezing,sore throat,watery eyes",Common Cold
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"body ache,cough,fatigue,fever,loss of smell",COVID-19
+"chills,diarrhea,fever,nausea,stomach pain",Food Poisoning
+"congestion,cough,pale skin,runny nose,sore throat",Common Cold
+"cloudy urine,congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"fatigue,high fever,rash,severe headache",Dengue
+"chills,cough,fatigue,fever",Influenza
+"dizziness,fatigue",Anemia
+"fever,sore throat",Strep Throat
+"diarrhea,fatigue,nausea,severe headache,stomach pain,vomiting",Gastroenteritis
+"chills,cough,itchy eyes",Allergic Rhinitis
+"chest tightness,shortness of breath,wheezing",Asthma
+"fatigue,high fever,pain behind eyes,rash,severe headache",Dengue
+"high fever,loss of appetite,nausea,rash,severe headache,vomiting",Dengue
+"cold hands,dizziness,fatigue,pale skin",Anemia
+"diarrhea,fatigue,stomach pain,vomiting",Food Poisoning
+"nausea,sensitivity to light",Migraine
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"body ache,cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"cough,fatigue,fever,headache,loss of smell",COVID-19
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"body ache,chills,cough,fatigue,fever,headache,sore throat",Influenza
+"high fever,joint pain,severe headache",Dengue
+"body ache,chills,cough",Influenza
+"dizziness,fatigue,headache,pale skin,shortness of breath",Anemia
+"body ache,cough,fatigue,fever,loss of appetite",Influenza
+"shortness of breath,wheezing",Asthma
+"nausea,rash,swollen glands",Strep Throat
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"chills,diarrhea,fever,nausea,sore throat,stomach pain,vomiting",Food Poisoning
+"dizziness,fatigue,shortness of breath",Anemia
+"dizziness,pale skin,shortness of breath",Anemia
+"cloudy urine,cough,shortness of breath",COVID-19
+"fatigue,joint pain,loss of appetite,pain behind eyes,rash,severe headache",Dengue
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"congestion,fatigue,runny nose,sneezing,sore throat",Common Cold
+"cough,fatigue,fever,rash,shortness of breath",COVID-19
+sensitivity to light,Migraine
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"frequent urination,lower abdominal pain",Urinary Tract Infection
+"chills,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"chest tightness,shortness of breath",Asthma
+"lower abdominal pain,pale skin,shortness of breath",Anemia
+"chest tightness,fatigue,pain behind eyes,wheezing",Asthma
+"fatigue,joint pain,nausea,pain behind eyes,rash,severe headache,stomach pain",Dengue
+"cold hands,dizziness,fatigue,pale skin,shortness of breath",Anemia
+"fever,sore throat,swollen glands",Strep Throat
+"chills,frequent urination,lower abdominal pain,vomiting",Urinary Tract Infection
+"congestion,cough,runny nose,sore throat",Common Cold
+"diarrhea,nausea,stomach pain",Food Poisoning
+"body ache,loss of smell,shortness of breath,sore throat",COVID-19
+"dizziness,headache,pale skin",Anemia
+itchy eyes,Allergic Rhinitis
+"congestion,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"diarrhea,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"dizziness,fatigue,headache,pale skin,shortness of breath",Anemia
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"congestion,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"burning urination,chills,frequent urination,lower abdominal pain,sore throat",Urinary Tract Infection
+"blurred vision,dizziness,headache,nausea,sensitivity to light,vomiting",Migraine
+"cough,itchy eyes,sneezing",Allergic Rhinitis
+"high fever,joint pain,pain behind eyes,rash,swollen glands",Dengue
+"blurred vision,burning urination,fever,frequent urination",Urinary Tract Infection
+"cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"body ache,cough,fatigue,loss of smell,shortness of breath,sore throat",COVID-19
+"cough,itchy eyes",Allergic Rhinitis
+"body ache,fatigue,sore throat",COVID-19
+"diarrhea,dizziness,fever,loss of appetite,nausea",Gastroenteritis
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+sneezing,Allergic Rhinitis
+"chills,nausea,rash,stomach pain",Food Poisoning
+"congestion,diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"body ache,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"burning urination,chills,cloudy urine,fever,lower abdominal pain",Urinary Tract Infection
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"blurred vision,burning urination,chills,fever,frequent urination",Urinary Tract Infection
+"dizziness,fatigue,headache,pale skin,shortness of breath",Anemia
+"chest tightness,sneezing,wheezing",Asthma
+"chest tightness,shortness of breath,wheezing",Asthma
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+sneezing,Allergic Rhinitis
+"congestion,cough,fatigue,runny nose,sneezing,sore throat",Common Cold
+"fever,sore throat",Strep Throat
+"runny nose,shortness of breath,wheezing",Asthma
+"body ache,chills,cough,fever,loss of appetite",Influenza
+"chest tightness,diarrhea",Gastroenteritis
+"body ache,cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"cough,fatigue,sneezing",Common Cold
+"cough,itchy eyes,runny nose",Allergic Rhinitis
+"chills,diarrhea,fatigue,stomach pain,vomiting",Food Poisoning
+"diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,fever,itchy eyes,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"diarrhea,stomach pain,vomiting",Food Poisoning
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"dizziness,fatigue",Anemia
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"burning urination,cloudy urine,frequent urination,lower abdominal pain,pale skin",Urinary Tract Infection
+"fatigue,high fever,joint pain,pain behind eyes,vomiting",Dengue
+"frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,fever,frequent urination,loss of smell,lower abdominal pain",Urinary Tract Infection
+"blurred vision,dizziness,headache",Migraine
+"fatigue,pain behind eyes,severe headache,vomiting",Dengue
+"congestion,cough,fatigue,sneezing,sore throat",Common Cold
+"joint pain,nausea,pain behind eyes,severe headache",Dengue
+"congestion,sneezing,sore throat",Common Cold
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"chest tightness,fatigue,pain behind eyes,shortness of breath,wheezing",Asthma
+"dizziness,fatigue,pale skin,stomach pain",Anemia
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"body ache,chills,cough,headache,sore throat",Influenza
+"burning urination,chills,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fatigue,high fever,joint pain,pain behind eyes,severe headache,vomiting",Dengue
+"fatigue,nausea,pain behind eyes",Dengue
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"burning urination,diarrhea,fever,nausea,vomiting",Food Poisoning
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"high fever,joint pain,nausea,pain behind eyes,severe headache",Dengue
+"burning urination,chest tightness,shortness of breath,wheezing",Asthma
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,fatigue,stomach pain,vomiting",Gastroenteritis
+"cloudy urine,fever,frequent urination,wheezing",Urinary Tract Infection
+"fever,swollen glands",Strep Throat
+"cold hands,dizziness,pale skin",Anemia
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"diarrhea,nausea,pale skin,stomach pain,vomiting",Food Poisoning
+"fever,rash,sore throat,swollen glands",Strep Throat
+"fatigue,fever,loss of smell,shortness of breath",COVID-19
+"burning urination,chills,cloudy urine,frequent urination,swollen glands",Urinary Tract Infection
+"dizziness,fatigue,pale skin",Anemia
+"joint pain,pain behind eyes,severe headache",Dengue
+"headache,nausea,sensitivity to light",Migraine
+"body ache,chills,cough,fever",Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"fever,nausea,shortness of breath,swollen glands",Strep Throat
+"diarrhea,fatigue,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"body ache,chills,cough,fever,headache,sore throat",Influenza
+"body ache,chills,cough,fatigue,fever,headache,loss of appetite",Influenza
+"fatigue,fever,loss of smell,shortness of breath",COVID-19
+"diarrhea,fever,nausea,severe headache,stomach pain,vomiting",Food Poisoning
+"body ache,chills,fatigue",Influenza
+"cough,itchy eyes,runny nose",Allergic Rhinitis
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"dizziness,headache,pale skin,stomach pain",Anemia
+"burning urination,fever,frequent urination,sensitivity to light",Urinary Tract Infection
+"fatigue,loss of smell,pale skin",Anemia
+"fever,headache,loss of appetite,nausea,sore throat,swollen glands",Strep Throat
+"dizziness,headache,sensitivity to light",Migraine
+"fever,rash,stomach pain,vomiting",Gastroenteritis
+"cough,fatigue,loss of smell,lower abdominal pain,shortness of breath,sore throat",COVID-19
+"congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"shortness of breath,wheezing",Asthma
+"congestion,cough,headache,runny nose,sneezing,sore throat",Common Cold
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"fatigue,high fever,joint pain,nausea,rash,severe headache,wheezing",Dengue
+"dizziness,fatigue,pale skin",Anemia
+"headache,nausea",Migraine
+"joint pain,pain behind eyes,rash",Dengue
+"dizziness,fatigue,headache,pale skin,shortness of breath",Anemia
+"headache,nausea",Migraine
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"diarrhea,fatigue,fever",Gastroenteritis
+"body ache,chills,fever",Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"body ache,chills,fatigue,fever",Influenza
+"congestion,cough,headache,loss of appetite,sneezing,sore throat",Common Cold
+"body ache,cough,fatigue,fever,sore throat",Influenza
+"fatigue,high fever,joint pain,pain behind eyes,rash,swollen glands",Dengue
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"fatigue,high fever,joint pain,rash,severe headache,vomiting",Dengue
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,itchy eyes,runny nose,sneezing,vomiting",Allergic Rhinitis
+"cloudy urine,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"headache,nausea,sensitivity to light",Migraine
+"cough,fatigue,runny nose,sneezing,sore throat",Common Cold
+"cough,fatigue,fever,loss of smell",COVID-19
+"body ache,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+lower abdominal pain,Urinary Tract Infection
+"congestion,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"burning urination,chills,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"blurred vision,headache,sensitivity to light",Migraine
+"cough,dizziness,headache,nausea,sensitivity to light",Migraine
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"body ache,chills,cough,fatigue,headache,loss of appetite",Influenza
+"nausea,pain behind eyes,swollen glands",Dengue
+"high fever,joint pain,pain behind eyes,rash,severe headache,shortness of breath",Dengue
+"congestion,fatigue,frequent urination,runny nose,sneezing,sore throat",Common Cold
+"fever,nausea,stomach pain,vomiting",Gastroenteritis
+"body ache,chills,fatigue,fever,loss of appetite,pale skin",Influenza
+"fatigue,pale skin,shortness of breath",Anemia
+"nausea,pain behind eyes,rash,severe headache",Dengue
+"fatigue,high fever,joint pain",Dengue
+"congestion,cough,fatigue,sneezing,sore throat",Common Cold
+"congestion,cough,fatigue,fever,shortness of breath",COVID-19
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"dizziness,headache,rash,sensitivity to light",Migraine
+"burning urination,fever,frequent urination,lower abdominal pain,swollen glands",Urinary Tract Infection
+"cough,fatigue,fever,shortness of breath,sore throat",COVID-19
+"congestion,cough,headache,runny nose,sore throat",Common Cold
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"itchy eyes,rash,sneezing",Allergic Rhinitis
+"fever,nausea,sore throat,swollen glands",Strep Throat
+"burning urination,fatigue,pale skin,shortness of breath",Anemia
+"cough,fatigue,headache,loss of smell,shortness of breath",COVID-19
+"cough,fever,loss of smell,sore throat",COVID-19
+"high fever,joint pain,pain behind eyes,rash,severe headache,sore throat",Dengue
+"headache,nausea,sensitivity to light,vomiting",Migraine
+"burning urination,cloudy urine,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,nausea,sore throat,swollen glands",Strep Throat
+"fatigue,high fever,pain behind eyes,rash,runny nose",Dengue
+"diarrhea,fatigue,nausea",Food Poisoning
+"diarrhea,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"headache,sensitivity to light",Migraine
+"fatigue,fever,loss of smell,stomach pain",COVID-19
+"cough,fatigue,headache,pale skin,shortness of breath",COVID-19
+"chest tightness,wheezing",Asthma
+"burning urination,frequent urination,lower abdominal pain,pale skin",Urinary Tract Infection
+"dizziness,nausea,sensitivity to light",Migraine
+"burning urination,dizziness,frequent urination",Urinary Tract Infection
+"fever,nausea,sore throat,swollen glands",Strep Throat
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"high fever,joint pain,pain behind eyes,severe headache,vomiting",Dengue
+"diarrhea,fever,stomach pain",Gastroenteritis
+"burning urination,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,sore throat,swollen glands",Strep Throat
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"fatigue,headache,loss of smell,shortness of breath,sore throat",COVID-19
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"dizziness,pale skin",Anemia
+"diarrhea,fatigue,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"body ache,chills,cough,fatigue,fever,nausea,sore throat",Influenza
+"chest tightness,cough,fatigue,wheezing",Asthma
+"body ache,cough,fatigue,fever,headache",COVID-19
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,cough,itchy eyes,pale skin,runny nose,sneezing",Allergic Rhinitis
+"pale skin,sore throat,swollen glands",Strep Throat
+"fatigue,high fever,joint pain,nausea,pain behind eyes,rash,runny nose,vomiting",Dengue
+"fatigue,nausea,runny nose,stomach pain,vomiting",Food Poisoning
+"body ache,chills,cloudy urine,cough,fatigue,fever,sore throat",Influenza
+"burning urination,frequent urination",Urinary Tract Infection
+"burning urination,high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"fever,rash,sore throat,swollen glands",Strep Throat
+"fever,sore throat,swollen glands",Strep Throat
+"shortness of breath,wheezing",Asthma
+"dizziness,headache,nausea,sensitivity to light",Migraine
+"chest tightness,congestion,cough,fatigue,shortness of breath,wheezing",Asthma
+"body ache,chills,cough,diarrhea,fatigue,headache",Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"cough,runny nose,sneezing",Allergic Rhinitis
+"high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"cough,fatigue,fever,headache,shortness of breath",COVID-19
+"diarrhea,fatigue,fever,stomach pain,vomiting,wheezing",Gastroenteritis
+"chest tightness,cough,fatigue,wheezing",Asthma
+"burning urination,chills,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"rash,sore throat,swollen glands",Strep Throat
+"cold hands,diarrhea,nausea,vomiting",Food Poisoning
+"fatigue,stomach pain,vomiting",Gastroenteritis
+"congestion,cough,sneezing",Common Cold
+"runny nose,sneezing",Allergic Rhinitis
+"burning urination,chills,frequent urination",Urinary Tract Infection
+"cough,fatigue,sneezing,sore throat",Common Cold
+"chest tightness,cough,wheezing",Asthma
+"itchy eyes,nausea,runny nose,sneezing",Allergic Rhinitis
+"cough,fatigue,shortness of breath,sore throat",COVID-19
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chest tightness,dizziness,headache,nausea,sensitivity to light,vomiting",Migraine
+"dizziness,fatigue,pale skin",Anemia
+"fever,rash,sore throat,swollen glands",Strep Throat
+"chills,diarrhea,fatigue,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fatigue,nausea,stomach pain,wheezing",Food Poisoning
+"fatigue,high fever,pain behind eyes,rash,severe headache",Dengue
+"high fever,joint pain,pain behind eyes,pale skin,rash,severe headache",Dengue
+"runny nose,watery eyes",Allergic Rhinitis
+"fatigue,pale skin,wheezing",Asthma
+"fatigue,fever,pale skin",Anemia
+"congestion,cough,sneezing,sore throat",Common Cold
+"body ache,chills,cough,fatigue,fever,headache",Influenza
+"body ache,fatigue,fever,headache,sore throat",Influenza
+"cough,fatigue,fever,shortness of breath,sore throat",COVID-19
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"body ache,chills,cough,fatigue,fever,sore throat",Influenza
+"congestion,cough,headache,runny nose,sneezing,sore throat",Common Cold
+"congestion,runny nose,sneezing,sore throat",Common Cold
+"headache,sore throat,swollen glands",Strep Throat
+"cloudy urine,lower abdominal pain,sore throat",Urinary Tract Infection
+"congestion,cough,headache,runny nose,sneezing,sore throat",Common Cold
+"congestion,cough,headache,runny nose,sore throat",Common Cold
+"cough,fatigue,shortness of breath,wheezing",Asthma
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"chest tightness,shortness of breath,wheezing",Asthma
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"blurred vision,body ache,chills,cough,fatigue,fever",Influenza
+"diarrhea,itchy eyes,loss of appetite,nausea,stomach pain,vomiting",Gastroenteritis
+"dizziness,fatigue,pale skin",Anemia
+"cold hands,dizziness,shortness of breath",Anemia
+"fever,sore throat,swollen glands",Strep Throat
+"nausea,runny nose,sore throat,swollen glands",Strep Throat
+"body ache,chills,cough,fatigue,fever,loss of appetite,stomach pain",Influenza
+"fever,headache,high fever,nausea,rash,sore throat,swollen glands",Strep Throat
+"burning urination,chills,cloudy urine,frequent urination,shortness of breath",Urinary Tract Infection
+"burning urination,high fever,lower abdominal pain",Urinary Tract Infection
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"congestion,cough,runny nose",Allergic Rhinitis
+"body ache,burning urination,frequent urination",Urinary Tract Infection
+"headache,nausea,sore throat,swollen glands",Strep Throat
+"dizziness,pale skin",Anemia
+"high fever,pain behind eyes,severe headache",Dengue
+"sensitivity to light,vomiting",Migraine
+"body ache,cough,fatigue,fever,loss of appetite",Influenza
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"blurred vision,dizziness,headache,nausea,sensitivity to light,vomiting",Migraine
+"cough,sore throat",Common Cold
+"body ache,chills,cough,fatigue,fever",Influenza
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"frequent urination,lower abdominal pain",Urinary Tract Infection
+"body ache,high fever,joint pain,nausea,rash,severe headache",Dengue
+"body ache,cough,fever",Influenza
+"body ache,cough,fatigue,fever,sore throat",Influenza
+"body ache,cough,fatigue,fever,loss of appetite,sore throat",Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"chills,diarrhea,fatigue,nausea,stomach pain",Food Poisoning
+"fever,joint pain,nausea,swollen glands",Strep Throat
+"burning urination,chills,cough,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"cough,itchy eyes,runny nose",Allergic Rhinitis
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"chest tightness,shortness of breath,wheezing",Asthma
+"burning urination,chills,cloudy urine,lower abdominal pain",Urinary Tract Infection
+"burning urination,cloudy urine,lower abdominal pain",Urinary Tract Infection
+"dizziness,headache,sensitivity to light",Migraine
+"nausea,sensitivity to light",Migraine
+"dizziness,headache,pale skin,shortness of breath",Anemia
+"fever,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,cough,pale skin,runny nose,sneezing,sore throat",Common Cold
+"chest tightness,shortness of breath,wheezing",Asthma
+"congestion,cough,headache,runny nose,sneezing,sore throat",Common Cold
+"high fever,joint pain,rash",Dengue
+"body ache,chills,fatigue,fever,pain behind eyes",Influenza
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"diarrhea,fatigue,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"fever,headache,sore throat",Strep Throat
+"diarrhea,fever,sensitivity to light,stomach pain,vomiting",Gastroenteritis
+"joint pain,nausea,pain behind eyes,rash,severe headache,vomiting",Dengue
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,headache,sore throat,swollen glands",Strep Throat
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"body ache,cough,fatigue,fever,headache,sore throat",Influenza
+"rash,swollen glands",Strep Throat
+"congestion,cough,headache,sensitivity to light,sneezing,sore throat",Common Cold
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache,vomiting",Dengue
+"chest tightness,cough,shortness of breath,sore throat,wheezing",Asthma
+"chest tightness,loss of smell,shortness of breath,wheezing",Asthma
+"chest tightness,fatigue,wheezing",Asthma
+"diarrhea,nausea,swollen glands,vomiting",Food Poisoning
+"fatigue,fever,loss of smell,shortness of breath",COVID-19
+"itchy eyes,sneezing",Allergic Rhinitis
+"body ache,cough,fever,loss of smell,shortness of breath",COVID-19
+sore throat,Strep Throat
+"fever,sore throat,swollen glands",Strep Throat
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"fatigue,headache,sensitivity to light",Migraine
+"sneezing,watery eyes",Allergic Rhinitis
+"chest tightness,congestion,cough,wheezing",Asthma
+"stomach pain,vomiting",Gastroenteritis
+"runny nose,sneezing,watery eyes",Allergic Rhinitis
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"fever,sore throat,swollen glands",Strep Throat
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"cold hands,headache",Migraine
+"cold hands,dizziness,fatigue",Anemia
+"chills,diarrhea,fever,stomach pain,vomiting",Food Poisoning
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"congestion,sneezing",Allergic Rhinitis
+"blurred vision,dizziness,nausea,sensitivity to light",Migraine
+"fatigue,headache,loss of smell,pale skin,shortness of breath",COVID-19
+"chills,diarrhea,nausea,stomach pain,vomiting,wheezing",Food Poisoning
+"chills,fever,loss of appetite,vomiting",Gastroenteritis
+"cough,fatigue,fever,headache,runny nose,sneezing,sore throat",Common Cold
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"body ache,chills,cough,fatigue,fever,headache,sore throat",Influenza
+"chills,diarrhea,fatigue,fever,nausea,stomach pain,vomiting",Food Poisoning
+"congestion,itchy eyes,rash,sneezing,watery eyes",Allergic Rhinitis
+"chills,fever,sore throat",Influenza
+"fever,sore throat,swollen glands",Strep Throat
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"diarrhea,fever,sneezing,vomiting",Gastroenteritis
+"body ache,cough,fatigue,fever,frequent urination,loss of smell,shortness of breath",COVID-19
+"chills,cough,fatigue,fever,headache,sore throat",Influenza
+"cold hands,dizziness,fatigue",Anemia
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"congestion,headache,runny nose,sneezing,sore throat",Common Cold
+"fever,loss of appetite,nausea,severe headache,stomach pain",Gastroenteritis
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"cough,fatigue,loss of smell",COVID-19
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"fever,nausea,pain behind eyes,swollen glands",Strep Throat
+"chest tightness,dizziness,shortness of breath,wheezing",Asthma
+"chills,dizziness,sensitivity to light",Migraine
+"dizziness,fatigue,pale skin",Anemia
+"cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"body ache,chills,fatigue,fever",Influenza
+"congestion,cough,headache,sneezing,sore throat,wheezing",Common Cold
+"headache,vomiting",Migraine
+"chills,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"frequent urination,lower abdominal pain",Urinary Tract Infection
+"cough,fatigue,loss of smell,shortness of breath",COVID-19
+"congestion,cough,headache,runny nose,sneezing,sore throat",Common Cold
+"fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"blurred vision,headache,nausea,sensitivity to light,vomiting",Migraine
+"fever,sore throat,swollen glands",Strep Throat
+"dizziness,headache,nausea,sensitivity to light,vomiting",Migraine
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"diarrhea,lower abdominal pain,stomach pain,vomiting",Gastroenteritis
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"fever,sore throat",Strep Throat
+"chest tightness,shortness of breath,wheezing",Asthma
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"diarrhea,nausea,stomach pain",Food Poisoning
+"burning urination,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,cough,dizziness,runny nose,sneezing",Common Cold
+"shortness of breath,wheezing",Asthma
+"dizziness,pale skin",Anemia
+"body ache,chills,cough,fatigue,fever,high fever",Influenza
+"dizziness,fatigue,pale skin,vomiting",Anemia
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"body ache,cough,fever,headache",Influenza
+"congestion,cough,sneezing,sore throat",Common Cold
+"fever,stomach pain",Gastroenteritis
+"blurred vision,congestion,cough,fatigue,runny nose,sore throat",Common Cold
+"congestion,cough,runny nose,sore throat",Common Cold
+"body ache,chills,cough,fatigue,fever,sore throat",Influenza
+"blurred vision,dizziness,headache,sensitivity to light,vomiting",Migraine
+shortness of breath,Asthma
+"cough,headache,runny nose,sneezing,sore throat",Common Cold
+"itchy eyes,sneezing",Allergic Rhinitis
+"burning urination,fatigue,high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"burning urination,chills",Urinary Tract Infection
+"body ache,cough,fever,loss of smell,sore throat",COVID-19
+"fever,sore throat,swollen glands",Strep Throat
+"cough,dizziness,sensitivity to light",Migraine
+"cough,fatigue,fever,shortness of breath",COVID-19
+"fever,rash",Strep Throat
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"headache,nausea,rash,sore throat,swollen glands",Strep Throat
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"dizziness,fatigue,itchy eyes,pale skin",Anemia
+"itchy eyes,runny nose",Allergic Rhinitis
+burning urination,Urinary Tract Infection
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"itchy eyes,rash,runny nose,sneezing",Allergic Rhinitis
+"cold hands,dizziness,fatigue,pale skin",Anemia
+"high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"diarrhea,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"dizziness,fatigue,headache,pale skin",Anemia
+"cough,fatigue,headache,loss of smell,shortness of breath",COVID-19
+"chills,diarrhea,fever,nausea,stomach pain",Food Poisoning
+"body ache,chills,cough,fatigue,fever,headache,sore throat",Influenza
+"cough,fatigue",Asthma
+"burning urination,chills,frequent urination,loss of appetite,lower abdominal pain",Urinary Tract Infection
+"cough,fatigue,fever,headache,loss of smell",COVID-19
+"blurred vision,congestion,headache,nausea,sensitivity to light,vomiting",Migraine
+"fatigue,nausea",Anemia
+"fever,nausea,rash,sore throat,swollen glands",Strep Throat
+"chest tightness,shortness of breath,wheezing",Asthma
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"dizziness,fatigue,headache,pale skin",Anemia
+"diarrhea,fever,nausea,vomiting",Gastroenteritis
+"congestion,runny nose,sneezing",Allergic Rhinitis
+"cough,fatigue,loss of smell,sore throat",COVID-19
+"diarrhea,fever,stomach pain,vomiting",Food Poisoning
+"fatigue,fever,stomach pain,vomiting",Food Poisoning
+"fever,nausea,stomach pain,vomiting",Gastroenteritis
+"diarrhea,joint pain,nausea,stomach pain",Gastroenteritis
+"burning urination,cloudy urine,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"diarrhea,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"congestion,cough,runny nose,sore throat",Common Cold
+"joint pain,pain behind eyes,rash,severe headache",Dengue
+"fever,nausea,rash,sore throat",Strep Throat
+"high fever,rash,severe headache,vomiting",Dengue
+"diarrhea,fatigue,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"chest tightness,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"body ache,cough,fatigue,loss of smell,shortness of breath",COVID-19
+"cough,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"congestion,cough,fatigue,headache,runny nose,sneezing,sore throat",Common Cold
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"cold hands,fatigue,high fever,pain behind eyes,rash,severe headache",Dengue
+"diarrhea,fever,nausea,vomiting",Food Poisoning
+"cold hands,dizziness,headache,nausea,sensitivity to light,vomiting",Migraine
+"blurred vision,headache,nausea,vomiting",Migraine
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"cold hands,dizziness,fatigue,pale skin,shortness of breath",Anemia
+"high fever,joint pain,nausea,pain behind eyes,severe headache",Dengue
+"fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"body ache,diarrhea,fever,nausea,stomach pain,vomiting",Gastroenteritis
+"chest tightness,shortness of breath,wheezing",Asthma
+"diarrhea,fever,nausea,vomiting",Gastroenteritis
+"fever,frequent urination,high fever,lower abdominal pain",Urinary Tract Infection
+"burning urination,cough,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chest tightness,fatigue,wheezing",Asthma
+"body ache,chills,fever",Influenza
+"headache,sensitivity to light,sneezing",Migraine
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"chills,diarrhea,fatigue,nausea,stomach pain",Food Poisoning
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"chest tightness,fatigue,high fever,pain behind eyes,rash,severe headache",Dengue
+"body ache,chills,fatigue,fever,joint pain,sore throat",Influenza
+"cough,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"diarrhea,fever,loss of appetite,rash,stomach pain,vomiting",Gastroenteritis
+"blurred vision,headache,nausea,pain behind eyes,sensitivity to light",Migraine
+"congestion,cough",Common Cold
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,cloudy urine,cough,lower abdominal pain",Urinary Tract Infection
+"burning urination,congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"cold hands,fatigue,headache",Anemia
+"cough,fatigue,loss of smell,shortness of breath",COVID-19
+"body ache,fatigue,fever,loss of appetite",Influenza
+"diarrhea,high fever,nausea,pain behind eyes,rash,vomiting",Dengue
+"headache,nausea,sensitivity to light",Migraine
+"body ache,chills,fatigue,fever,sore throat",Influenza
+"chills,cough,fatigue,fever,loss of appetite,sore throat,vomiting",Influenza
+"nausea,rash,swollen glands",Strep Throat
+"burning urination,dizziness,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,cloudy urine,fever,lower abdominal pain,sore throat",Urinary Tract Infection
+"itchy eyes,runny nose",Allergic Rhinitis
+"fever,sore throat,swollen glands",Strep Throat
+"congestion,runny nose,sneezing,sore throat",Common Cold
+"congestion,cough,headache,sneezing,sore throat",Common Cold
+"fever,sore throat,swollen glands",Strep Throat
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"cough,runny nose,sneezing,sore throat,watery eyes",Common Cold
+"congestion,cough,fatigue,rash,runny nose,sneezing,sore throat",Common Cold
+"cough,itchy eyes,runny nose,vomiting,watery eyes",Allergic Rhinitis
+"diarrhea,joint pain,nausea,stomach pain,vomiting",Food Poisoning
+"blurred vision,nausea",Migraine
+"fever,headache,rash,stomach pain",Strep Throat
+"congestion,itchy eyes,sneezing",Allergic Rhinitis
+fever,Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fatigue,fever,loss of smell,watery eyes",COVID-19
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"dizziness,fatigue",Anemia
+"blurred vision,sensitivity to light",Migraine
+"fever,sore throat,swollen glands",Strep Throat
+"chills,cough,fatigue,fever,headache,loss of appetite,sore throat",Influenza
+"burning urination,chest tightness,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,stomach pain",Gastroenteritis
+"chills,cough,fatigue,fever,sore throat",Influenza
+"dizziness,headache,sensitivity to light",Migraine
+"fatigue,high fever,joint pain,pain behind eyes,rash,vomiting",Dengue
+"fatigue,fever,shortness of breath",COVID-19
+"cold hands,dizziness,fatigue,joint pain,shortness of breath",Anemia
+"blurred vision,headache",Migraine
+"body ache,chills,cough,fatigue",Influenza
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"diarrhea,high fever,nausea,stomach pain,vomiting",Food Poisoning
+"chills,cold hands,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"chest tightness,shortness of breath,wheezing",Asthma
+"chest tightness,cough,fatigue,wheezing",Asthma
+"cough,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"body ache,chills,cough,fatigue,fever",Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"fever,sneezing,sore throat,swollen glands",Strep Throat
+"dizziness,fatigue,pale skin",Anemia
+"body ache,chills,cough,fatigue,fever",Influenza
+"cough,shortness of breath,wheezing",Asthma
+"burning urination,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"congestion,cough,sneezing,sore throat",Common Cold
+"fever,nausea,stomach pain,vomiting",Food Poisoning
+"body ache,chills,cough,fatigue,loss of appetite",Influenza
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+wheezing,Asthma
+"headache,nausea,sensitivity to light",Migraine
+"chest tightness,cough,wheezing",Asthma
+"congestion,cough,fatigue,runny nose,sneezing,sore throat",Common Cold
+"body ache,chills,cough,fatigue,fever",Influenza
+"chest tightness,cough,wheezing",Asthma
+"diarrhea,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"cloudy urine,fatigue,fever,loss of appetite,stomach pain",Gastroenteritis
+"high fever,pain behind eyes,rash,severe headache,vomiting",Dengue
+"chest tightness,shortness of breath,wheezing",Asthma
+"chills,cough,fatigue,fever,sore throat",Influenza
+shortness of breath,Asthma
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"congestion,cough,fatigue,runny nose,sneezing",Common Cold
+"body ache,chills,cough,fatigue,fever,loss of appetite,loss of smell",Influenza
+"body ache,chills,fatigue,fever,loss of appetite,nausea",Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"chills,congestion,cough,fatigue,fever",Influenza
+"high fever,joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"chest tightness,pale skin,shortness of breath,wheezing",Asthma
+"burning urination,cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"body ache,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"body ache,fever,shortness of breath,sore throat",COVID-19
+"sore throat,swollen glands",Strep Throat
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"burning urination,chills,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chills,diarrhea,fatigue,fever,nausea,stomach pain,vomiting",Food Poisoning
+"cough,itchy eyes,sneezing,watery eyes",Allergic Rhinitis
+"chills,fever,nausea,sneezing,stomach pain,vomiting",Food Poisoning
+"fatigue,high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"burning urination,cold hands,lower abdominal pain",Urinary Tract Infection
+"fever,rash,sore throat,swollen glands",Strep Throat
+"fever,stomach pain,vomiting",Gastroenteritis
+"high fever,joint pain,pain behind eyes,rash,runny nose",Dengue
+"headache,nausea,sensitivity to light",Migraine
+"dizziness,fatigue,headache,pale skin,shortness of breath",Anemia
+"fever,rash,sore throat,swollen glands",Strep Throat
+"fever,headache,nausea,sore throat",Strep Throat
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,sore throat,swollen glands",Strep Throat
+"high fever,joint pain,pain behind eyes,rash,vomiting,watery eyes",Dengue
+"itchy eyes,runny nose,watery eyes",Allergic Rhinitis
+"chest tightness,shortness of breath",Asthma
+"chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chest tightness,shortness of breath",Asthma
+"fever,rash,swollen glands",Strep Throat
+"shortness of breath,stomach pain,wheezing",Asthma
+"chest tightness,shortness of breath,wheezing",Asthma
+"diarrhea,fever,loss of appetite,vomiting",Food Poisoning
+"dizziness,nausea,sensitivity to light,vomiting",Migraine
+"cold hands,headache,pale skin",Anemia
+"fatigue,fever,headache",COVID-19
+"fever,sore throat,swollen glands",Strep Throat
+"cough,fatigue,fever,shortness of breath",COVID-19
+"sensitivity to light,vomiting",Migraine
+"congestion,fatigue,headache,runny nose,sneezing,sore throat",Common Cold
+"dizziness,loss of appetite,nausea,sensitivity to light",Migraine
+"blurred vision,headache,nausea,sensitivity to light,vomiting",Migraine
+"body ache,chills,cough,fatigue",Influenza
+"cold hands,dizziness,fatigue,pale skin,shortness of breath",Anemia
+"diarrhea,itchy eyes,stomach pain",Gastroenteritis
+"fever,sore throat,swollen glands",Strep Throat
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"congestion,cough,headache,itchy eyes,runny nose,sneezing,sore throat",Common Cold
+"cough,fatigue,headache,loss of smell,shortness of breath",COVID-19
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"cloudy urine,runny nose,sneezing,sore throat",Common Cold
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"joint pain,pain behind eyes,rash,vomiting",Dengue
+"headache,loss of smell,sensitivity to light",Migraine
+"congestion,cough,headache,runny nose,sneezing",Common Cold
+"headache,rash",Strep Throat
+"blurred vision,headache,nausea,sensitivity to light",Migraine
+"cough,fatigue,loss of smell,shortness of breath",COVID-19
+"fever,nausea",Strep Throat
+"congestion,itchy eyes,loss of smell,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"fever,headache,sore throat",Strep Throat
+"cough,fatigue,fever,headache,loss of smell,sore throat",COVID-19
+"nausea,sensitivity to light",Migraine
+"body ache,chills,cough,fever",Influenza
+"congestion,cough,itchy eyes,sneezing,sore throat",Common Cold
+"body ache,chills,cough,loss of appetite,loss of smell,sore throat",Influenza
+"burning urination,chills,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chills,diarrhea,fever,nausea,stomach pain",Food Poisoning
+"fever,stomach pain,vomiting",Gastroenteritis
+"fever,sore throat,swollen glands",Strep Throat
+"diarrhea,itchy eyes,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"high fever,nausea,rash,sensitivity to light,severe headache",Dengue
+"cough,itchy eyes,sneezing",Allergic Rhinitis
+"diarrhea,fatigue,fever,stomach pain,vomiting",Gastroenteritis
+"blurred vision,dizziness,headache,itchy eyes,nausea,sensitivity to light,vomiting",Migraine
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"cold hands,dizziness,fatigue,pale skin",Anemia
+"headache,nausea,sensitivity to light",Migraine
+"cough,headache,runny nose,sneezing,sore throat",Common Cold
+"diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"blurred vision,headache,sensitivity to light",Migraine
+"headache,nausea,sensitivity to light,vomiting",Migraine
+"headache,nausea,sensitivity to light,vomiting",Migraine
+"diarrhea,fever,loss of appetite,nausea,stomach pain,vomiting",Gastroenteritis
+"fever,sore throat",Strep Throat
+"congestion,cough,runny nose,sore throat",Common Cold
+"chest tightness,shortness of breath,wheezing",Asthma
+"burning urination,fever,frequent urination",Urinary Tract Infection
+"body ache,cough,fatigue",Influenza
+"congestion,cough,headache,runny nose,sneezing",Common Cold
+"blurred vision,dizziness,headache",Migraine
+cold hands,Anemia
+shortness of breath,Asthma
+"pain behind eyes,rash,severe headache",Dengue
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"fever,nausea,sore throat,swollen glands",Strep Throat
+"body ache,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"congestion,cough,runny nose,severe headache,sneezing,sore throat",Common Cold
+"chills,diarrhea,nausea,stomach pain",Food Poisoning
+"chest tightness,cough,shortness of breath,wheezing",Asthma
+"diarrhea,fatigue,stomach pain,vomiting",Food Poisoning
+"chest tightness,shortness of breath",Asthma
+"high fever,joint pain,pain behind eyes,severe headache",Dengue
+"body ache,chills,fatigue,fever,headache,loss of appetite,shortness of breath,sore throat",Influenza
+"chills,cough,fever,headache,sore throat",Influenza
+"cough,itchy eyes,runny nose",Allergic Rhinitis
+"cough,fatigue,fever,loss of smell",COVID-19
+"dizziness,nausea,sensitivity to light,vomiting",Migraine
+"high fever,joint pain,pain behind eyes,severe headache",Dengue
+"congestion,cough,fatigue,runny nose",Common Cold
+"fever,headache,nausea,sore throat",Strep Throat
+"cold hands,dizziness,fatigue,pale skin",Anemia
+"burning urination,cloudy urine,fever,frequent urination",Urinary Tract Infection
+"dizziness,nausea,sensitivity to light,vomiting",Migraine
+"chest tightness,shortness of breath",Asthma
+"burning urination,diarrhea,stomach pain,vomiting",Food Poisoning
+"fever,headache,nausea,sore throat,swollen glands",Strep Throat
+"high fever,pain behind eyes,rash,severe headache",Dengue
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"fatigue,pale skin,shortness of breath",Anemia
+"burning urination,frequent urination,lower abdominal pain,pain behind eyes",Urinary Tract Infection
+"chest tightness,cough,severe headache,shortness of breath",Asthma
+"chills,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"diarrhea,nausea",Food Poisoning
+"diarrhea,vomiting",Gastroenteritis
+"body ache,chills,cough,frequent urination,headache,loss of appetite",Influenza
+"burning urination,fever",Urinary Tract Infection
+"chills,diarrhea,stomach pain,vomiting",Food Poisoning
+"congestion,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"body ache,chills,cough,fatigue,fever,headache",Influenza
+"headache,nausea",Migraine
+"fatigue,high fever,joint pain,pain behind eyes,rash,vomiting",Dengue
+"burning urination,diarrhea,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"diarrhea,nausea,stomach pain",Food Poisoning
+"body ache,chills,cough,fatigue,fever,sore throat",Influenza
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath,sore throat",COVID-19
+"burning urination,chills,cloudy urine",Urinary Tract Infection
+"cough,headache,runny nose,sneezing",Common Cold
+"diarrhea,nausea,vomiting",Food Poisoning
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"body ache,chills,cough,fever,loss of appetite,nausea",Influenza
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"headache,nausea,sensitivity to light",Migraine
+"headache,sensitivity to light,vomiting",Migraine
+"dizziness,fatigue,pale skin",Anemia
+"diarrhea,frequent urination,stomach pain,vomiting",Food Poisoning
+"chills,cough,fatigue,headache",Influenza
+"body ache,fever,rash,sore throat,swollen glands",Strep Throat
+"high fever,joint pain,nausea,pain behind eyes,rash,severe headache",Dengue
+"chest tightness,shortness of breath,wheezing",Asthma
+"fever,headache,sore throat,swollen glands",Strep Throat
+"body ache,chills,cough,fever,headache",Influenza
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"dizziness,loss of smell",Anemia
+"chest tightness,shortness of breath,wheezing",Asthma
+"cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"fever,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"headache,nausea,sensitivity to light,vomiting",Migraine
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"chills,nausea,vomiting",Food Poisoning
+"body ache,chills,cough,fatigue,fever,headache",Influenza
+"cold hands,dizziness,fatigue,headache,pale skin",Anemia
+"chills,cough,fever",Influenza
+"body ache,chills,cough,fever",Influenza
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"congestion,cough,fatigue,sneezing,sore throat",Common Cold
+"chest tightness,lower abdominal pain,shortness of breath",Asthma
+"fatigue,fever,loss of smell,shortness of breath",COVID-19
+"chills,diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"joint pain,pain behind eyes,rash",Dengue
+"chest tightness,cough,itchy eyes,sneezing",Allergic Rhinitis
+"cough,high fever,wheezing",Asthma
+"diarrhea,fever,nausea,stomach pain",Food Poisoning
+"fatigue,headache,pale skin,shortness of breath",Anemia
+"joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"dizziness,fatigue,headache,pale skin",Anemia
+"congestion,cough,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"congestion,cough,fatigue,runny nose,sneezing,sore throat",Common Cold
+"fatigue,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"chills,diarrhea,fatigue,fever,nausea,stomach pain",Food Poisoning
+"dizziness,headache,nausea,sensitivity to light,vomiting",Migraine
+"burning urination,chills,frequent urination,lower abdominal pain,pale skin",Urinary Tract Infection
+"high fever,joint pain,nausea,rash",Dengue
+"cough,fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"body ache,chills,cough,wheezing",Influenza
+"cough,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"chest tightness,fatigue,shortness of breath",Asthma
+"fatigue,shortness of breath,wheezing",Asthma
+"burning urination,frequent urination,stomach pain",Urinary Tract Infection
+"fever,headache,sensitivity to light,sore throat,swollen glands",Strep Throat
+"fatigue,fever,headache,loss of smell,shortness of breath",COVID-19
+"burning urination,cloudy urine,fever,frequent urination",Urinary Tract Infection
+"blurred vision,headache,sensitivity to light",Migraine
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"diarrhea,fatigue,loss of appetite,nausea,vomiting",Gastroenteritis
+"chills,cold hands,diarrhea,fatigue,fever,nausea,vomiting",Food Poisoning
+"cough,fatigue,fever,loss of smell,sore throat,wheezing",COVID-19
+"fatigue,headache",Anemia
+"fever,headache,nausea,rash,sore throat",Strep Throat
+"itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"fatigue,pale skin",Anemia
+"body ache,cough,sore throat",Influenza
+"headache,nausea,sensitivity to light,vomiting",Migraine
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"high fever,joint pain,pain behind eyes,rash,vomiting",Dengue
+"cold hands,fever,vomiting",Gastroenteritis
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"chest tightness,shortness of breath",Asthma
+"cough,fatigue,fever,loss of smell,shortness of breath,sore throat,stomach pain",COVID-19
+"chest tightness,cough,fatigue,wheezing",Asthma
+"dizziness,fatigue,pale skin",Anemia
+"cold hands,dizziness,fatigue,itchy eyes,pale skin",Anemia
+"dizziness,pale skin",Anemia
+"cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"fatigue,runny nose,sneezing,sore throat",Common Cold
+"blurred vision,chest tightness,headache,nausea,vomiting",Migraine
+"diarrhea,fever,high fever,nausea,stomach pain,vomiting",Gastroenteritis
+"chest tightness,fatigue,shortness of breath,wheezing",Asthma
+"cough,fatigue,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"burning urination,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,headache,nausea,sensitivity to light",Migraine
+"chest tightness,chills,fatigue,wheezing",Asthma
+"diarrhea,loss of appetite,loss of smell,vomiting",Gastroenteritis
+"burning urination,fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chest tightness,frequent urination,wheezing",Asthma
+"fever,headache,sore throat,swollen glands",Strep Throat
+"dizziness,fatigue,pale skin",Anemia
+"nausea,stomach pain",Food Poisoning
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"diarrhea,stomach pain,vomiting",Food Poisoning
+"chills,diarrhea,nausea,stomach pain",Food Poisoning
+"diarrhea,stomach pain,vomiting",Gastroenteritis
+"fatigue,shortness of breath,wheezing",Asthma
+"congestion,cough,fatigue,headache,runny nose,sore throat",Common Cold
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"body ache,cough,fatigue,fever,headache,sore throat",COVID-19
+"cold hands,dizziness,fatigue,headache,pale skin",Anemia
+"congestion,cough,itchy eyes,runny nose,sneezing",Allergic Rhinitis
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"chest tightness,fatigue,sensitivity to light,shortness of breath,wheezing",Asthma
+"burning urination,chills,frequent urination",Urinary Tract Infection
+"fatigue,fever,nausea,stomach pain,vomiting",Food Poisoning
+"body ache,chills,cough,fatigue",Influenza
+"cold hands,fever,sore throat,swollen glands",Strep Throat
+"chills,diarrhea,stomach pain,vomiting",Food Poisoning
+"chest tightness,shortness of breath,wheezing",Asthma
+"cough,headache",COVID-19
+"fatigue,fever,rash,sore throat,swollen glands",Strep Throat
+"chills,diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"body ache,chills,cough,fatigue,fever,headache,loss of appetite,sore throat",Influenza
+"body ache,chills,congestion,cough,fatigue,fever,loss of appetite",Influenza
+"burning urination,chills,cloudy urine,frequent urination",Urinary Tract Infection
+"blurred vision,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"chest tightness,cough,fatigue,pale skin,shortness of breath",Asthma
+"headache,nausea,sensitivity to light",Migraine
+"cough,fatigue,fever,loss of smell",COVID-19
+"joint pain,pain behind eyes,rash,severe headache",Dengue
+"burning urination,cloudy urine,frequent urination,joint pain,lower abdominal pain",Urinary Tract Infection
+"diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"dizziness,headache,pale skin",Anemia
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"body ache,chills,cough,fatigue,fever",Influenza
+"cough,fatigue,fever,shortness of breath",COVID-19
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"fatigue,high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"chills,headache,nausea,sensitivity to light,vomiting",Migraine
+"diarrhea,fatigue,nausea,runny nose,stomach pain,vomiting",Food Poisoning
+"cough,fatigue,fever,frequent urination,loss of smell,shortness of breath",COVID-19
+"high fever,joint pain,pain behind eyes,rash",Dengue
+"cough,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"fever,nausea,sore throat,swollen glands",Strep Throat
+"blurred vision,headache,nausea",Migraine
+"fatigue,high fever,joint pain,rash,severe headache",Dengue
+"diarrhea,fever,nausea",Food Poisoning
+"burning urination,chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"itchy eyes,lower abdominal pain,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"congestion,runny nose,sneezing",Allergic Rhinitis
+"high fever,nausea,pain behind eyes,rash,severe headache",Dengue
+"chills,frequent urination,lower abdominal pain",Urinary Tract Infection
+"congestion,cough,runny nose,sneezing,sore throat",Common Cold
+"chest tightness,shortness of breath",Asthma
+"dizziness,fatigue,pale skin,shortness of breath",Anemia
+"dizziness,fatigue,pale skin",Anemia
+"joint pain,nausea,pain behind eyes,rash",Dengue
+"fever,stomach pain,vomiting",Gastroenteritis
+"fatigue,pale skin",Anemia
+"cough,fever,shortness of breath,sore throat",COVID-19
+"headache,sensitivity to light",Migraine
+"diarrhea,nausea,rash,stomach pain,vomiting",Food Poisoning
+"diarrhea,fatigue,nausea,stomach pain,vomiting",Food Poisoning
+"body ache,chills,cough,fatigue,fever,loss of appetite",Influenza
+"stomach pain,vomiting",Food Poisoning
+"diarrhea,fever,stomach pain,vomiting",Gastroenteritis
+"diarrhea,fever,loss of appetite,stomach pain,vomiting",Gastroenteritis
+"dizziness,headache,nausea,sensitivity to light",Migraine
+"chills,diarrhea,nausea,shortness of breath,stomach pain",Food Poisoning
+"chest tightness,cough,fatigue,shortness of breath,wheezing",Asthma
+"joint pain,pain behind eyes",Dengue
+"cold hands,dizziness,fatigue,pale skin,shortness of breath",Anemia
+"congestion,cough,fatigue,headache,runny nose,sneezing,sore throat",Common Cold
+"dizziness,fatigue,headache,pale skin",Anemia
+"chills,congestion,cough,fatigue,runny nose,sneezing,sore throat",Common Cold
+"headache,sensitivity to light",Migraine
+"fatigue,high fever,joint pain,pain behind eyes,severe headache",Dengue
+"body ache,cough,fatigue,fever,shortness of breath,sore throat",COVID-19
+"congestion,cough,fatigue,rash,runny nose,sneezing",Common Cold
+"diarrhea,fever,stomach pain,vomiting",Food Poisoning
+"congestion,cough,sore throat",Common Cold
+"body ache,fatigue,fever,loss of smell",COVID-19
+"chills,diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"congestion,high fever,pain behind eyes,rash,severe headache",Dengue
+"high fever,joint pain,pain behind eyes",Dengue
+"chills,diarrhea,fatigue,nausea,stomach pain,vomiting,wheezing",Food Poisoning
+"fever,pain behind eyes,sore throat,swollen glands",Strep Throat
+"blurred vision,swollen glands",Strep Throat
+"blurred vision,dizziness,headache,nausea,sensitivity to light",Migraine
+"burning urination,sneezing,watery eyes",Allergic Rhinitis
+"fever,shortness of breath",COVID-19
+"headache,nausea",Migraine
+"body ache,cough,fatigue,fever",Influenza
+"burning urination,chills,frequent urination,lower abdominal pain,stomach pain",Urinary Tract Infection
+"headache,nausea,sensitivity to light,vomiting",Migraine
+"fever,headache,sore throat,swollen glands",Strep Throat
+"joint pain,pain behind eyes,rash,severe headache,vomiting",Dengue
+"fever,nausea,stomach pain",Food Poisoning
+"fever,rash,sore throat,swollen glands",Strep Throat
+"chest tightness,shortness of breath,wheezing",Asthma
+"fever,headache,sore throat,swollen glands",Strep Throat
+"cough,fever,headache,loss of smell,shortness of breath,sore throat",COVID-19
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"congestion,itchy eyes,runny nose,watery eyes",Allergic Rhinitis
+"fatigue,fever,loss of smell,shortness of breath",COVID-19
+"body ache,chills,fatigue,severe headache",Influenza
+"dizziness,fatigue,sensitivity to light,shortness of breath",Anemia
+"diarrhea,fever,loss of appetite,nausea,stomach pain",Gastroenteritis
+"fever,headache",Strep Throat
+"burning urination,dizziness,headache,nausea,vomiting",Migraine
+"body ache,chills,fatigue,fever,headache,loss of appetite",Influenza
+"fatigue,high fever,nausea,severe headache,wheezing",Dengue
+nausea,Migraine
+"chest tightness,itchy eyes,runny nose,sneezing,watery eyes",Allergic Rhinitis
+"body ache,cough,fever",Influenza
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"cloudy urine,cough,runny nose,sneezing",Common Cold
+"fever,rash,sore throat,swollen glands",Strep Throat
+"fever,loss of appetite,loss of smell,vomiting",Gastroenteritis
+"cough,fatigue,fever,headache,pain behind eyes",Influenza
+"fever,headache,rash,sore throat,swollen glands",Strep Throat
+"nausea,sensitivity to light,vomiting",Migraine
+lower abdominal pain,Urinary Tract Infection
+"congestion,pain behind eyes,runny nose",Common Cold
+"chest tightness,shortness of breath,wheezing",Asthma
+"chills,cough,fatigue,fever,loss of appetite",Influenza
+"diarrhea,nausea,vomiting",Food Poisoning
+"fatigue,headache,nausea,sensitivity to light",Migraine
+"body ache,chills,cough,fatigue,fever",Influenza
+"body ache,fever,headache,loss of smell,shortness of breath,sore throat",COVID-19
+"fever,rash,sore throat,swollen glands",Strep Throat
+"congestion,cough,fatigue,runny nose",Common Cold
+"fever,sore throat,swollen glands",Strep Throat
+"congestion,cough,fatigue,headache,runny nose,sneezing,sore throat",Common Cold
+"fatigue,pale skin,shortness of breath",Anemia
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,fever,nausea,stomach pain,vomiting",Food Poisoning
+"congestion,cough,fatigue,runny nose,sneezing,sore throat",Common Cold
+"fever,nausea,rash,sore throat,swollen glands",Strep Throat
+"chills,cough,fever",Influenza
+"chills,diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"fever,nausea,sore throat,swollen glands",Strep Throat
+"body ache,cough,fatigue,fever",Influenza
+"chest tightness,shortness of breath,wheezing",Asthma
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"fever,nausea,stomach pain,vomiting",Gastroenteritis
+"headache,nausea,rash,sensitivity to light",Migraine
+"chest tightness,shortness of breath,wheezing",Asthma
+"chills,cough,fatigue,fever,watery eyes",Influenza
+"fever,loss of smell,nausea,sore throat,swollen glands",Strep Throat
+"diarrhea,fever,stomach pain,vomiting",Food Poisoning
+"dizziness,fatigue,headache,pale skin",Anemia
+"headache,nausea,sensitivity to light",Migraine
+"burning urination,chills,cloudy urine,diarrhea,frequent urination,lower abdominal pain",Urinary Tract Infection
+"body ache,cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"chills,fatigue,fever",Influenza
+"congestion,cough,headache,nausea,runny nose,sneezing",Common Cold
+"high fever,joint pain,pain behind eyes,rash,severe headache",Dengue
+"fever,frequent urination,lower abdominal pain",Urinary Tract Infection
+"burning urination,cloudy urine,frequent urination,lower abdominal pain",Urinary Tract Infection
+"diarrhea,fatigue,nausea,stomach pain",Food Poisoning
+"cough,fatigue,fever,loss of smell,shortness of breath",COVID-19
+"chills,fever,sore throat,swollen glands",Strep Throat
+"body ache,chills,cough,fatigue,fever,loss of appetite,loss of smell",Influenza
+"cough,diarrhea,loss of appetite,stomach pain",Gastroenteritis
+"burning urination,frequent urination,lower abdominal pain",Urinary Tract Infection
+"chills,diarrhea,fever,nausea,vomiting",Food Poisoning
+"chills,diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"diarrhea,nausea,stomach pain,vomiting",Food Poisoning
+"chest tightness,cough,wheezing",Asthma
